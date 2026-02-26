@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jon</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-950 text-white font-sans scroll-smooth">
+
+
+<header class="fixed w-full bg-slate-950/80 backdrop-blur-md z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-orange-500">Student</h1>
+
+    <nav class="hidden md:flex gap-8 text-gray-300">
+      <a href="#home" class="hover:text-orange-400 transition">Home</a>
+      <a href="#about" class="hover:text-orange-400 transition">About</a>
+      <a href="#services" class="hover:text-orange-400 transition">Services</a>
+      <a href="#projects" class="hover:text-orange-400 transition">Projects</a>
+      <a href="#contact" class="hover:text-orange-400 transition">Contact</a>
+    </nav>
+  </div>
+</header>
+
+
+<section id="home" class="min-h-screen flex items-center bg-gradient-to-r from-slate-950 via-slate-900 to-slate-950">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+    <div>
+      <h2 class="text-5xl font-bold mb-4">
+        Hello<span class="text-orange-500">.</span>
+      </h2>
+      <h3 class="text-3xl mb-4">I am Jon </h3>
+      <h1 class="text-5xl font-extrabold mb-6 text-orange-500">
+        A student at Jcoders
+      </h1>
+
+      <div class="flex gap-4">
+        <button class="bg-orange-500 px-6 py-3 rounded-lg hover:bg-orange-600 transition">
+          Hire me
+        </button>
+        <button class="border border-orange-500 px-6 py-3 rounded-lg hover:bg-orange-500 hover:text-white transition">
+          About me
+        </button>
+      </div>
+    </div>
+
+    <div class="flex justify-center">
+      <div class="relative">
+        <div class="absolute inset-0 rounded-full bg-orange-500 blur-3xl opacity-30"></div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Default_pfp.svg/250px-Default_pfp.svg.png"
+             class="relative rounded-2xl shadow-2xl w-96" />
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="py-16 bg-slate-900">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10">Technologies</h2>
+    <div class="flex flex-wrap justify-center gap-6 text-gray-400">
+      <span class="hover:text-orange-400 transition">HTML</span>
+      <span class="hover:text-orange-400 transition">CSS</span>
+      <span class="hover:text-orange-400 transition">Figma</span>
+      <span class="hover:text-orange-400 transition">GitHub</span>
+      <span class="hover:text-orange-400 transition">Scratch</span>
+    </div>
+  </div>
+</section>
+
+
+<section id="about" class="py-20 bg-slate-950">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h2 class="text-4xl font-bold mb-6">About Me</h2>
+      <p class="text-gray-400 leading-relaxed">
+        I am a student at the academy of J-Coders.
+        I have been here for ove 1 year and have learnt a lot of usefull information
+      </p>
+    </div>
+
+    <div class="bg-slate-900 rounded-2xl p-8 shadow-xl">
+      <h3 class="text-2xl font-semibold mb-4 text-orange-500">50+</h3>
+      <p class="text-gray-400">Projects Completed</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="services" class="py-20 bg-slate-900">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-12">Services</h2>
+
+
+      <div class="bg-slate-800 p-8 rounded-2xl hover:scale-105 transition shadow-lg">
+        <h3 class="text-xl font-semibold mb-4 text-orange-500">Graphic design</h3>
+        <p class="text-gray-400">I can make your project look cleaner!</p>
+      </div>
+
+      <div class="bg-slate-800 p-8 rounded-2xl hover:scale-105 transition shadow-lg mt-4">
+        <h3 class="text-xl font-semibold mb-4 text-orange-500">Coding</h3>
+        <p class="text-gray-400">I can make you a whole webpage!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="projects" class="py-20 bg-slate-950">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h2 class="text-4xl font-bold mb-12">Projects</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-slate-900 p-6 rounded-xl hover:scale-105 transition">
+        <h3 class="text-lg font-semibold text-orange-500">Portofolio</h3>
+      </div>
+      <div class="bg-slate-900 p-6 rounded-xl hover:scale-105 transition">
+        <h3 class="text-lg font-semibold text-orange-500">Trainkos</h3>
+      </div>
+      <div class="bg-slate-900 p-6 rounded-xl hover:scale-105 transition">
+        <h3 class="text-lg font-semibold text-orange-500">Travel Company</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="contact" class="py-20 bg-slate-900">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="text-4xl font-bold mb-6">Contact Us</h2>
+    <button class="bg-orange-500 px-8 py-3 rounded-lg hover:bg-orange-600 transition">
+      Send Message
+    </button>
+  </div>
+</section>
+
+</body>
+</html>
